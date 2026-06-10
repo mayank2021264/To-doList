@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <h1>To-Do List</h1>
+    <div class="container">
+        <input class="input" type="text" placeholder="Item Name" id="itemName">
+        <input type="text" placeholder="Deadline" class="input"
+        onfocus="(this.type='date')" onblur="(this.type='text')" id="deadline">
+        <select id="priority">
+            <option value="">Priority</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+        </select>
+        <button id="addButton">Add Item</button>
+    </div>
+
+    <section  class="todo">
+        <h3>Today's TodoList</h3>
+        <div id="todayTodo">
+
+        </div>
+    </section>
+
+    <section  class="todo">
+        <h3>Future TodoList</h3>
+        <div id="FutureTodo">
+
+        </div>
+    </section>
+
+    <section  class="todo">
+        <h3>Completed TodoList</h3>
+        <div id="completedTodo">
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
